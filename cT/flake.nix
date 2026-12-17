@@ -14,8 +14,8 @@
         "aarch64-linux"
         "aarch64-darwin"
       ];
-      perSystem = { pkgs, system, ... }: {
-        devShells.${system}.default = pkgs.mkShell {
+      perSystem = { pkgs, ... }: {
+        devShells.default = pkgs.mkShell {
           nativeBuildInputs = [
             pkgs.clang-tools
             pkgs.gnumake
