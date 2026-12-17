@@ -16,7 +16,7 @@
       ];
       perSystem = { pkgs, ... }: {
         devShells.default = pkgs.mkShell {
-          nativeBuildInputs = [
+          packages = [
             pkgs.clang-tools
             pkgs.gnumake
             pkgs.gcc
@@ -24,8 +24,6 @@
             pkgs.valgrind
             pkgs.bear
           ];
-
-          runtimeInputs = [];
         };
       };
     };
